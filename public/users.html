@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Users</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="users">
+  <div class="app-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Users</p>
+        <h1>Manage Customers</h1>
+        <p>Create, edit, and delete users with a clean interface.</p>
+      </div>
+      <nav class="page-nav">
+        <a href="index.html" class="nav-link">Dashboard</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="orders.html" class="nav-link">Orders</a>
+      </nav>
+    </header>
+
+    <main class="page-grid">
+      <section class="panel panel-form">
+        <form id="userForm" class="form-card">
+          <h3 id="userFormTitle">Add User</h3>
+          <input type="hidden" id="userId" />
+          <input type="text" id="userName" placeholder="Full name" required />
+          <input type="email" id="userEmail" placeholder="Email address" required />
+          <div class="form-actions">
+            <button type="submit" id="userFormSubmit" class="button button-primary">Save User</button>
+            <button type="button" id="cancelUserEdit" class="button secondary">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel panel-list">
+        <div class="panel-header">
+          <h2>User list</h2>
+          <button id="refreshUsers" class="button secondary">Refresh</button>
+        </div>
+        <div id="userList" class="list-card"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
